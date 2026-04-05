@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>စားသောက်ဆိုင် မီနူး</title>
+
+<style>
+body {
+  font-family: sans-serif;
+  margin: 0;
+  background: #f2f2f2;
+}
+
+header {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-size: 20px;
+}
+
+.container {
+  padding: 15px;
+}
+
+.category {
+  margin-top: 20px;
+}
+
+.category h2 {
+  border-bottom: 2px solid #ddd;
+  padding-bottom: 5px;
+}
+
+.item {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px;
+  background: white;
+  margin-top: 8px;
+  border-radius: 10px;
+  font-size: 16px;
+}
+
+.price {
+  font-weight: bold;
+  color: green;
+}
+
+.qr-section {
+  margin-top: 30px;
+  text-align: center;
+}
+
+canvas {
+  margin-top: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<header>🍽️ စားသောက်ဆိုင် မီနူး</header>
+
+<div class="container">
+
+  <!-- အစားအစာ -->
+  <div class="category">
+    <h2>🍛 အစားအစာ</h2>
+
+    <div class="item"><span>ကြက်သားထမင်း</span><span class="price">3500 Ks</span></div>
+    <div class="item"><span>ဝက်သားထမင်း</span><span class="price">4000 Ks</span></div>
+    <div class="item"><span>ငါးကြော်ထမင်း</span><span class="price">3500 Ks</span></div>
+    <div class="item"><span>ကြက်သားဟင်းထမင်း</span><span class="price">4500 Ks</span></div>
+    <div class="item"><span>ဝက်သားဟင်းထမင်း</span><span class="price">5000 Ks</span></div>
+
+    <div class="item"><span>မုန့်ဟင်းခါး</span><span class="price">1500 Ks</span></div>
+    <div class="item"><span>ရှမ်းခေါက်ဆွဲ</span><span class="price">2500 Ks</span></div>
+    <div class="item"><span>မိုးဟင်း</span><span class="price">2000 Ks</span></div>
+    <div class="item"><span>အုန်းနို့ခေါက်ဆွဲ</span><span class="price">3000 Ks</span></div>
+
+  </div>
+
+  <!-- အကြော် -->
+  <div class="category">
+    <h2>🍟 အကြော်</h2>
+
+    <div class="item"><span>အာလူးကြော်</span><span class="price">2000 Ks</span></div>
+    <div class="item"><span>ငှက်ပျောကြော်</span><span class="price">1500 Ks</span></div>
+    <div class="item"><span>ပုဇွန်ကြော်</span><span class="price">3000 Ks</span></div>
+    <div class="item"><span>ကြက်သားကြော်</span><span class="price">3500 Ks</span></div>
+
+  </div>
+
+  <!-- သောက်စရာ -->
+  <div class="category">
+    <h2>☕ သောက်စရာ</h2>
+
+    <div class="item"><span>ကော်ဖီ</span><span class="price">1500 Ks</span></div>
+    <div class="item"><span>လက်ဖက်ရည်</span><span class="price">1500 Ks</span></div>
+    <div class="item"><span>အေးသောက်ရည်</span><span class="price">1000 Ks</span></div>
+    <div class="item"><span>သစ်သီးရည်</span><span class="price">2000 Ks</span></div>
+    <div class="item"><span>ဘီယာ</span><span class="price">3000 Ks</span></div>
+
+  </div>
+
+  <!-- QR -->
+  <div class="qr-section">
+    <h3>📱 QR ကို Scan လုပ်ပြီး မီနူးကြည့်ပါ</h3>
+    <canvas id="qrcode"></canvas>
+  </div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/qrcode/build/qrcode.min.js"></script>
+
+<script>
+function generateQR() {
+  const canvas = document.getElementById('qrcode');
+
+  // IMPORTANT: replace with your hotspot IP
+  const url = "http://192.168.43.1:8000/menu.html";
+
+  QRCode.toCanvas(canvas, url, function (error) {
+    if (error) console.error(error);
+  });
+}
+
+generateQR();
+</script>
+
+</body>
+</html>
