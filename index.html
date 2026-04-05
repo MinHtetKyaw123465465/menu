@@ -9,7 +9,7 @@
 body {
   font-family: sans-serif;
   margin: 0;
-  background: #f2f2f2;
+  background: #f5f5f5;
 }
 
 header {
@@ -28,36 +28,34 @@ header {
   margin-top: 20px;
 }
 
-.grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
+.category h2 {
+  margin-bottom: 10px;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: white;
+  padding: 12px;
+  margin-top: 8px;
+  border-radius: 10px;
+  font-size: 16px;
+}
+
+.left {
+  display: flex;
+  align-items: center;
   gap: 10px;
 }
 
-.card {
-  background: white;
-  border-radius: 12px;
-  overflow: hidden;
-  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
-}
-
-.card img {
-  width: 100%;
-  height: 120px;
-  object-fit: cover;
-}
-
-.card-body {
-  padding: 10px;
-}
-
-.name {
-  font-weight: bold;
+.icon {
+  font-size: 22px;
 }
 
 .price {
   color: green;
-  margin-top: 5px;
+  font-weight: bold;
 }
 </style>
 </head>
@@ -71,97 +69,74 @@ header {
 <!-- FOOD -->
 <div class="category">
 <h2>🍛 အစားအစာ</h2>
-<div class="grid">
 
-<div class="card">
-<img src="https://upload.wikimedia.org/wikipedia/commons/6/6e/Mohinga.jpg">
-<div class="card-body">
-<div class="name">မုန့်ဟင်းခါး</div>
+<div class="item">
+<div class="left"><span class="icon">🍜</span>မုန့်ဟင်းခါး</div>
 <div class="price">1500 Ks</div>
 </div>
-</div>
 
-<div class="card">
-<img src="https://upload.wikimedia.org/wikipedia/commons/3/35/Fried_rice.jpg">
-<div class="card-body">
-<div class="name">ကြက်သားထမင်းကြော်</div>
+<div class="item">
+<div class="left"><span class="icon">🍚</span>ကြက်သားထမင်းကြော်</div>
 <div class="price">3000 Ks</div>
 </div>
-</div>
 
-<div class="card">
-<img src="https://upload.wikimedia.org/wikipedia/commons/2/2c/Shan_noodles.jpg">
-<div class="card-body">
-<div class="name">ရှမ်းခေါက်ဆွဲ</div>
+<div class="item">
+<div class="left"><span class="icon">🍜</span>ရှမ်းခေါက်ဆွဲ</div>
 <div class="price">2500 Ks</div>
 </div>
-</div>
 
-<div class="card">
-<img src="https://upload.wikimedia.org/wikipedia/commons/0/0b/Pork_curry.jpg">
-<div class="card-body">
-<div class="name">ဝက်သားဟင်း</div>
+<div class="item">
+<div class="left"><span class="icon">🍛</span>ဝက်သားဟင်း</div>
 <div class="price">4000 Ks</div>
 </div>
-</div>
 
-</div>
 </div>
 
 <!-- SNACK -->
 <div class="category">
 <h2>🍟 အကြော်</h2>
-<div class="grid">
 
-<div class="card">
-<img src="https://upload.wikimedia.org/wikipedia/commons/a/a8/French_fries.jpg">
-<div class="card-body">
-<div class="name">အာလူးကြော်</div>
+<div class="item">
+<div class="left"><span class="icon">🍟</span>အာလူးကြော်</div>
 <div class="price">2000 Ks</div>
 </div>
-</div>
 
-<div class="card">
-<img src="https://upload.wikimedia.org/wikipedia/commons/f/fc/Fried_chicken.jpg">
-<div class="card-body">
-<div class="name">ကြက်သားကြော်</div>
+<div class="item">
+<div class="left"><span class="icon">🍗</span>ကြက်သားကြော်</div>
 <div class="price">3500 Ks</div>
 </div>
+
+<div class="item">
+<div class="left"><span class="icon">🍤</span>ပုဇွန်ကြော်</div>
+<div class="price">3000 Ks</div>
 </div>
 
-</div>
 </div>
 
 <!-- DRINK -->
 <div class="category">
 <h2>☕ သောက်စရာ</h2>
-<div class="grid">
 
-<div class="card">
-<img src="https://upload.wikimedia.org/wikipedia/commons/4/45/A_small_cup_of_coffee.JPG">
-<div class="card-body">
-<div class="name">ကော်ဖီ</div>
+<div class="item">
+<div class="left"><span class="icon">☕</span>ကော်ဖီ</div>
 <div class="price">1500 Ks</div>
 </div>
-</div>
 
-<div class="card">
-<img src="https://upload.wikimedia.org/wikipedia/commons/7/7c/Milk_tea.jpg">
-<div class="card-body">
-<div class="name">လက်ဖက်ရည်</div>
+<div class="item">
+<div class="left"><span class="icon">🧋</span>လက်ဖက်ရည်</div>
 <div class="price">1500 Ks</div>
 </div>
-</div>
 
-<div class="card">
-<img src="https://upload.wikimedia.org/wikipedia/commons/3/3a/Orange_juice_1.jpg">
-<div class="card-body">
-<div class="name">သစ်သီးရည်</div>
+<div class="item">
+<div class="left"><span class="icon">🥤</span>သစ်သီးရည်</div>
 <div class="price">2000 Ks</div>
 </div>
+
+<div class="item">
+<div class="left"><span class="icon">🍺</span>ဘီယာ</div>
+<div class="price">3000 Ks</div>
 </div>
 
-</div>
 </div>
 
 </div>
